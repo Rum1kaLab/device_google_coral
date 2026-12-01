@@ -10,6 +10,13 @@ DEVICE_COMMON_PATH := device/google/coral
 include build/make/target/board/BoardConfigMainlineCommon.mk
 include build/make/target/board/BoardConfigPixelCommon.mk
 
+# Ignore overriding commands errors
+BUILD_BROKEN_DUP_RULES := true
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
+BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
+ALLOW_MISSING_DEPENDENCIES := true
+DISABLE_ARTIFACT_PATH_REQUIREMENTS := true
+
 # A/B
 AB_OTA_UPDATER := true
 
