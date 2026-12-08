@@ -128,7 +128,7 @@ persist.vendor.verbose_logging_enabled=false
 ro.oem_unlock_supported=1
 
 # Privapp Permissions
-ro.control_privapp_permissions=enforce
+ro.control_privapp_permissions=log
 
 # SoC
 ro.soc.manufacturer=Qualcomm
