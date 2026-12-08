@@ -12,4 +12,6 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_coral.mk \
-    $(LOCAL_DIR)/lineage_flame.mk
+    $(LOCAL_DIR)/lineage_flame.mk \
+    voltage_coral:$(LOCAL_DIR)/lineage_coral.mk \
+    voltage_flame:$(LOCAL_DIR)/lineage_flame.mk
