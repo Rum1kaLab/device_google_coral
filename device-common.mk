@@ -144,8 +144,9 @@ PRODUCT_PACKAGES += \
 $(call soong_config_set_bool,QTI_GPT_UTILS,USE_BSG_FRAMEWORK,false)
 
 # Camera
+$(call soong_config_set_bool,gch,use_stock_camera_provider,true)
 PRODUCT_PACKAGES += \
-    android.hardware.camera.provider@2.7-service-google
+    android.hardware.camera.provider@2.7-service-google-floral
 
 # Characteristics
 PRODUCT_CHARACTERISTICS := nosdcard

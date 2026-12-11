@@ -40,7 +40,8 @@ TARGET_ENABLE_BLUR := true
 # Enable features
 TARGET_SUPPORTS_QUICK_TAP := true
 BYPASS_CHARGE_SUPPORTED := true
-TARGET_FACE_UNLOCK_SUPPORTED := true
+# On Pixel 4/ 4XL, must set false if you don't want Face2D (ParanoidSense)
+TARGET_FACE_UNLOCK_SUPPORTED := false
 USE_PIXEL_CHARGING := true
 TARGET_NEEDS_VULKAN_MEDIA_FIX := true
 PRODUCT_BUILD_IGNORE_APEX_CONTRIBUTION_CONTENTS := true
@@ -71,3 +72,5 @@ $(call inherit-product, vendor/google/coral/coral-vendor.mk)
 
 # Stock coral Google Camera, isolated to the experimental coral product.
 $(call inherit-product, device/google/coral/camera/camera.mk)
+
+PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST := %
